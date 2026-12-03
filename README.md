@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,339 · **Forks**: 458 · **Open issues**: 302 · **Contributors**: 541
+- **Stars**: 2,339 · **Forks**: 458 · **Open issues**: 302 · **Contributors**: 542
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 2 | 1 |
-| last60d | 2026-10-02 | 4 | 10 | 1 | 0 | 2 | 12 |
-| 90d | 2026-09-02 | 4 | 11 | 4 | 1 | 2 | 13 |
-| last180d | 2026-06-04 | 7 | 22 | 9 | 1 | 4 | 27 |
-| 360d | 2025-12-06 | 15 | 55 | 12 | 2 | 4 | 77 |
-| last720d | 2024-12-11 | 27 | 161 | 12 | 4 | 4 | 368 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 2 | 1 |
+| last60d | 2026-10-04 | 4 | 10 | 1 | 0 | 2 | 12 |
+| 90d | 2026-09-04 | 4 | 11 | 4 | 1 | 2 | 13 |
+| last180d | 2026-06-06 | 7 | 22 | 9 | 1 | 4 | 27 |
+| 360d | 2025-12-08 | 15 | 54 | 12 | 2 | 4 | 77 |
+| last720d | 2024-12-13 | 27 | 155 | 12 | 4 | 4 | 368 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:48:34Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:14:55Z._
