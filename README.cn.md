@@ -41,41 +41,41 @@ x install aws-iam-authenticator
 
 ## 发布
 
-- **最新版本**: `v0.7.24` (2026-10-23)
-- **最近提交**: 2026-12-03
+- **最新版本**: `v0.7.25` (2026-12-04)
+- **最近提交**: 2026-12-04
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 2,339 · **Fork**: 459 · **开放 issue**: 302 · **贡献者**: 544
+- **Star**: 2,338 · **Fork**: 459 · **开放 issue**: 302 · **贡献者**: 544
 
 ## 累计统计
 
-- **发布数**: 70 · **已合并 PR**: 536 · **开放 PR**: 13 · **已关闭 issue**: 294 · **开放 issue**: 8 · **提交数**: 1057
+- **发布数**: 71 · **已合并 PR**: 537 · **开放 PR**: 12 · **已关闭 issue**: 294 · **开放 issue**: 8 · **提交数**: 1059
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 1 | 0 | 2 | 2 |
-| last60d | 2026-10-05 | 4 | 11 | 1 | 0 | 2 | 13 |
-| 90d | 2026-09-05 | 4 | 12 | 5 | 1 | 2 | 14 |
-| last180d | 2026-06-07 | 7 | 23 | 10 | 1 | 4 | 28 |
-| 360d | 2025-12-09 | 15 | 55 | 13 | 2 | 4 | 78 |
-| last720d | 2024-12-14 | 27 | 155 | 13 | 4 | 4 | 361 |
+| 30d | 2026-11-05 | 1 | 2 | 0 | 0 | 2 | 3 |
+| last60d | 2026-10-06 | 5 | 12 | 0 | 0 | 2 | 14 |
+| 90d | 2026-09-06 | 5 | 13 | 4 | 1 | 2 | 15 |
+| last180d | 2026-06-08 | 8 | 23 | 9 | 1 | 4 | 29 |
+| 360d | 2025-12-10 | 16 | 56 | 12 | 2 | 4 | 79 |
+| last720d | 2024-12-15 | 28 | 156 | 12 | 4 | 4 | 360 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [authenticator_0.7.24_checksums.txt](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/authenticator_0.7.24_checksums.txt) | 759 B | `other` |
-| [aws-iam-authenticator_0.7.24_darwin_amd64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_darwin_amd64) | 33.4 MiB | `native/darwin/x64` |
-| [aws-iam-authenticator_0.7.24_darwin_arm64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_darwin_arm64) | 31.1 MiB | `native/darwin/arm64` |
-| [aws-iam-authenticator_0.7.24_linux_amd64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_linux_amd64) | 32.6 MiB | `native/linux/x64` |
-| [aws-iam-authenticator_0.7.24_linux_arm64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_linux_arm64) | 30.3 MiB | `native/linux/arm64` |
-| [aws-iam-authenticator_0.7.24_linux_ppc64le](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_linux_ppc64le) | 32.1 MiB | `other` |
-| [aws-iam-authenticator_0.7.24_linux_s390x](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_linux_s390x) | 33.6 MiB | `other` |
-| [aws-iam-authenticator_0.7.24_windows_amd64.exe](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.24/aws-iam-authenticator_0.7.24_windows_amd64.exe) | 33.3 MiB | `native/win/x64` |
+| [authenticator_0.7.25_checksums.txt](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/authenticator_0.7.25_checksums.txt) | 759 B | `other` |
+| [aws-iam-authenticator_0.7.25_darwin_amd64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_darwin_amd64) | 33.4 MiB | `native/darwin/x64` |
+| [aws-iam-authenticator_0.7.25_darwin_arm64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_darwin_arm64) | 31.1 MiB | `native/darwin/arm64` |
+| [aws-iam-authenticator_0.7.25_linux_amd64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_amd64) | 32.6 MiB | `native/linux/x64` |
+| [aws-iam-authenticator_0.7.25_linux_arm64](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_arm64) | 30.3 MiB | `native/linux/arm64` |
+| [aws-iam-authenticator_0.7.25_linux_ppc64le](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_ppc64le) | 32.1 MiB | `other` |
+| [aws-iam-authenticator_0.7.25_linux_s390x](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_s390x) | 33.6 MiB | `other` |
+| [aws-iam-authenticator_0.7.25_windows_amd64.exe](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_windows_amd64.exe) | 33.3 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -86,4 +86,4 @@ aws-iam-authenticator 的安装元数据由 [x-cmd/install](https://github.com/x
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T02:23:05Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T09:27:13Z._
