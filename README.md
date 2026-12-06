@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,338 · **Forks**: 459 · **Open issues**: 302 · **Contributors**: 544
+- **Stars**: 2,338 · **Forks**: 459 · **Open issues**: 302 · **Contributors**: 545
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 2 | 0 | 0 | 2 | 3 |
-| last60d | 2026-10-06 | 5 | 12 | 0 | 0 | 2 | 14 |
-| 90d | 2026-09-06 | 5 | 13 | 4 | 1 | 2 | 15 |
-| last180d | 2026-06-08 | 8 | 23 | 9 | 1 | 4 | 29 |
-| 360d | 2025-12-10 | 16 | 56 | 12 | 2 | 4 | 79 |
-| last720d | 2024-12-15 | 28 | 156 | 12 | 4 | 4 | 360 |
+| 30d | 2026-11-06 | 1 | 2 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 5 | 12 | 0 | 0 | 2 | 0 |
+| 90d | 2026-09-07 | 5 | 13 | 3 | 1 | 2 | 0 |
+| last180d | 2026-06-09 | 8 | 23 | 9 | 1 | 4 | 0 |
+| 360d | 2025-12-11 | 16 | 56 | 12 | 2 | 4 | 0 |
+| last720d | 2024-12-16 | 28 | 155 | 12 | 4 | 4 | 360 |
 
 ## Release assets
 
@@ -77,6 +77,15 @@ Lowest-scoring checks:
 | [aws-iam-authenticator_0.7.25_linux_s390x](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_s390x) | 33.6 MiB | `other` |
 | [aws-iam-authenticator_0.7.25_windows_amd64.exe](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_windows_amd64.exe) | 33.3 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **63** distros on [repology.org](https://repology.org/project/aws-iam-authenticator). **2** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.7.25` | ✅ latest |
+| Nix unstable | `0.7.24` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aws-iam-authenticator` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -86,4 +95,4 @@ Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:27:12Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:32:25Z._
