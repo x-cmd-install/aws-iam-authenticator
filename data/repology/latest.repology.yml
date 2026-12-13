@@ -2,9 +2,9 @@
   srcname: aws-iam-authenticator
   binname: aws-iam-authenticator
   visiblename: aws-iam-authenticator
-  version: 0.7.24
-  origversion: 0.7.24-1
-  status: outdated
+  version: 0.7.25
+  origversion: 0.7.25-1
+  status: newest
   summary: A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster
   maintainers:
     - orax@aur
@@ -14,9 +14,9 @@
   srcname: aws-iam-authenticator-bin
   binname: aws-iam-authenticator-bin
   visiblename: aws-iam-authenticator-bin
-  version: 0.7.24
-  origversion: 0.7.24-1
-  status: outdated
+  version: 0.7.25
+  origversion: 0.7.25-1
+  status: newest
   summary: A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster
   maintainers:
     - orax@aur
@@ -37,16 +37,16 @@
 - repo: chocolatey
   binname: aws-iam-authenticator
   visiblename: AWS IAM Authenticator for Kubernetes
-  version: 0.7.24
+  version: 0.7.25
   origversion: null
-  status: outdated
+  status: newest
   summary: A tool to use AWS IAM credentials to authenticate to a Kubernetes cluster
 - repo: freebsd
   srcname: security/aws-iam-authenticator
   binname: aws-iam-authenticator
   visiblename: security/aws-iam-authenticator
   version: 0.7.24
-  origversion: null
+  origversion: 0.7.24_1
   status: outdated
   summary: Use AWS IAM credentials to authenticate to a Kubernetes cluster
   maintainers:
@@ -176,9 +176,18 @@
   subrepo: devops
   binname: aws-iam-authenticator
   visiblename: aws-iam-authenticator
+  version: 0.7.25
+  origversion: 0.7.25-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: aws-iam-authenticator
+  visiblename: aws-iam-authenticator
   version: 0.7.24
   origversion: 0.7.24-1~ops2deb
-  status: outdated
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -550,12 +559,12 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: opensuse_leap_15_5
-  subrepo: updates/sle
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
   srcname: aws-iam-authenticator
   visiblename: aws-iam-authenticator
   version: 0.5.3
-  origversion: 0.5.3-150000.1.12.1
+  origversion: 0.5.3-150000.1.9.1
   status: outdated
   summary: Authenticate to Kubernetes cluster using AWS IAM credentials
   licenses:
@@ -576,7 +585,7 @@
   categories:
     - Development/Languages/Other
   vulnerable: true
-- repo: opensuse_leap_15_6
+- repo: opensuse_leap_15_5
   subrepo: updates/sle
   srcname: aws-iam-authenticator
   visiblename: aws-iam-authenticator
@@ -590,11 +599,11 @@
     - Development/Languages/Other
   vulnerable: true
 - repo: opensuse_leap_15_6
-  subrepo: main/oss
+  subrepo: updates/sle
   srcname: aws-iam-authenticator
   visiblename: aws-iam-authenticator
   version: 0.5.3
-  origversion: 0.5.3-150000.1.9.1
+  origversion: 0.5.3-150000.1.12.1
   status: outdated
   summary: Authenticate to Kubernetes cluster using AWS IAM credentials
   licenses:
