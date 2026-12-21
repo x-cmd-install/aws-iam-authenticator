@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 2 | 1 | 0 | 1 | 3 |
-| last60d | 2026-10-21 | 2 | 4 | 1 | 0 | 2 | 6 |
-| 90d | 2026-09-21 | 5 | 12 | 3 | 0 | 2 | 14 |
-| last180d | 2026-06-23 | 7 | 21 | 9 | 1 | 4 | 28 |
-| 360d | 2025-12-25 | 15 | 54 | 10 | 2 | 4 | 77 |
-| last720d | 2024-12-30 | 27 | 153 | 10 | 3 | 4 | 357 |
+| 30d | 2026-11-21 | 1 | 2 | 1 | 0 | 1 | 2 |
+| last60d | 2026-10-22 | 2 | 4 | 1 | 0 | 2 | 3 |
+| 90d | 2026-09-22 | 5 | 12 | 3 | 0 | 2 | 14 |
+| last180d | 2026-06-24 | 7 | 21 | 9 | 1 | 4 | 26 |
+| 360d | 2025-12-26 | 15 | 54 | 10 | 2 | 4 | 77 |
+| last720d | 2024-12-31 | 27 | 153 | 10 | 3 | 4 | 357 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:54:47Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:45:34Z._
