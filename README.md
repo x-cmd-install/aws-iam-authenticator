@@ -24,16 +24,6 @@ Total: **12,193** lines of code across **121** files in the top 5 languages.
 | Makefile | 155 | 31 | 37 | 1 |
 | Python | 26 | 1 | 2 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.9 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/kubernetes-sigs/aws-iam-authenticator>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 2 | 1 | 0 | 1 | 2 |
-| last60d | 2026-10-25 | 1 | 2 | 1 | 0 | 2 | 3 |
-| 90d | 2026-09-25 | 5 | 12 | 3 | 0 | 2 | 14 |
-| last180d | 2026-06-27 | 7 | 20 | 9 | 1 | 4 | 26 |
-| 360d | 2025-12-29 | 15 | 54 | 10 | 2 | 4 | 77 |
-| last720d | 2025-01-03 | 27 | 153 | 10 | 3 | 4 | 357 |
+| 30d | 2026-11-25 | 1 | 2 | 1 | 0 | 1 | 2 |
+| last60d | 2026-10-26 | 1 | 2 | 1 | 0 | 2 | 3 |
+| 90d | 2026-09-26 | 5 | 12 | 3 | 0 | 2 | 14 |
+| last180d | 2026-06-28 | 7 | 20 | 9 | 1 | 4 | 26 |
+| 360d | 2025-12-30 | 15 | 54 | 10 | 2 | 4 | 77 |
+| last720d | 2025-01-04 | 27 | 153 | 10 | 3 | 4 | 357 |
 
 ## Release assets
 
@@ -86,4 +76,4 @@ Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:50Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:21:16Z._
