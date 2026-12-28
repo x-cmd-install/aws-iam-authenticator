@@ -24,16 +24,6 @@ Total: **12,193** lines of code across **121** files in the top 5 languages.
 | Makefile | 155 | 31 | 37 | 1 |
 | Python | 26 | 1 | 2 | 1 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.9 / 10**
-
-Lowest-scoring checks:
-
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
-- **Fuzzing** (0/10) — project is not fuzzed
-
 ## Source
 
 - **Upstream**: <https://github.com/kubernetes-sigs/aws-iam-authenticator>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 2 | 2 | 0 | 2 | 2 |
-| last60d | 2026-10-28 | 1 | 2 | 2 | 0 | 3 | 3 |
-| 90d | 2026-09-28 | 5 | 12 | 3 | 0 | 3 | 14 |
-| last180d | 2026-06-30 | 7 | 20 | 9 | 1 | 5 | 26 |
-| 360d | 2026-01-01 | 15 | 54 | 11 | 2 | 5 | 77 |
-| last720d | 2025-01-06 | 27 | 153 | 11 | 3 | 5 | 357 |
+| 30d | 2026-11-28 | 1 | 2 | 2 | 0 | 2 | 0 |
+| last60d | 2026-10-29 | 1 | 2 | 2 | 0 | 3 | 3 |
+| 90d | 2026-09-29 | 5 | 12 | 3 | 0 | 3 | 14 |
+| last180d | 2026-07-01 | 7 | 20 | 9 | 1 | 5 | 26 |
+| 360d | 2026-01-02 | 15 | 54 | 11 | 2 | 5 | 77 |
+| last720d | 2025-01-07 | 27 | 151 | 11 | 3 | 5 | 357 |
 
 ## Release assets
 
@@ -77,15 +67,6 @@ Lowest-scoring checks:
 | [aws-iam-authenticator_0.7.25_linux_s390x](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_linux_s390x) | 33.6 MiB | `other` |
 | [aws-iam-authenticator_0.7.25_windows_amd64.exe](https://github.com/kubernetes-sigs/aws-iam-authenticator/releases/download/v0.7.25/aws-iam-authenticator_0.7.25_windows_amd64.exe) | 33.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **67** distros on [repology.org](https://repology.org/project/aws-iam-authenticator). **9** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.7.25` | ✅ latest |
-| Nix unstable | `0.7.24` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `aws-iam-authenticator` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +76,4 @@ Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:50:59Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:39:37Z._
