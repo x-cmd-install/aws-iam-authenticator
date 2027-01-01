@@ -24,6 +24,16 @@ x install aws-iam-authenticator
 | Makefile | 155 | 31 | 37 | 1 |
 | Python | 26 | 1 | 2 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.9 / 10**
+
+评分最低的几项:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/kubernetes-sigs/aws-iam-authenticator>
@@ -37,22 +47,22 @@ x install aws-iam-authenticator
 
 ## 流行度
 
-- **Star**: 2,337 · **Fork**: 459 · **开放 issue**: 303 · **贡献者**: 549
+- **Star**: 2,337 · **Fork**: 459 · **开放 issue**: 304 · **贡献者**: 549
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 537 · **开放 PR**: 11 · **已关闭 issue**: 295 · **开放 issue**: 8 · **提交数**: 1059
+- **发布数**: 71 · **已合并 PR**: 537 · **开放 PR**: 11 · **已关闭 issue**: 295 · **开放 issue**: 9 · **提交数**: 1059
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 2 | 2 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 1 | 2 | 2 | 0 | 3 | 3 |
-| 90d | 2026-10-02 | 5 | 12 | 3 | 0 | 3 | 14 |
-| last180d | 2026-07-04 | 7 | 20 | 9 | 1 | 5 | 26 |
-| 360d | 2026-01-05 | 15 | 54 | 11 | 2 | 5 | 77 |
-| last720d | 2025-01-10 | 27 | 151 | 11 | 3 | 5 | 351 |
+| 30d | 2026-12-02 | 1 | 2 | 2 | 0 | 2 | 0 |
+| last60d | 2026-11-02 | 1 | 2 | 2 | 0 | 4 | 3 |
+| 90d | 2026-10-03 | 5 | 12 | 3 | 0 | 4 | 14 |
+| last180d | 2026-07-05 | 7 | 20 | 9 | 1 | 6 | 26 |
+| 360d | 2026-01-06 | 15 | 54 | 11 | 2 | 6 | 77 |
+| last720d | 2025-01-11 | 27 | 151 | 11 | 3 | 6 | 351 |
 
 ## Release 资产
 
@@ -76,4 +86,4 @@ aws-iam-authenticator 的安装元数据由 [x-cmd/install](https://github.com/x
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:44:18Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:05:22Z._

@@ -24,6 +24,16 @@ Total: **12,193** lines of code across **121** files in the top 5 languages.
 | Makefile | 155 | 31 | 37 | 1 |
 | Python | 26 | 1 | 2 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.9 / 10**
+
+Lowest-scoring checks:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/kubernetes-sigs/aws-iam-authenticator>
@@ -37,22 +47,22 @@ Total: **12,193** lines of code across **121** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,337 · **Forks**: 459 · **Open issues**: 303 · **Contributors**: 549
+- **Stars**: 2,337 · **Forks**: 459 · **Open issues**: 304 · **Contributors**: 549
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 537 · **Open PRs**: 11 · **Closed issues**: 295 · **Open issues**: 8 · **Commits**: 1059
+- **Releases**: 71 · **Merged PRs**: 537 · **Open PRs**: 11 · **Closed issues**: 295 · **Open issues**: 9 · **Commits**: 1059
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 2 | 2 | 0 | 1 | 0 |
-| last60d | 2026-11-01 | 1 | 2 | 2 | 0 | 3 | 3 |
-| 90d | 2026-10-02 | 5 | 12 | 3 | 0 | 3 | 14 |
-| last180d | 2026-07-04 | 7 | 20 | 9 | 1 | 5 | 26 |
-| 360d | 2026-01-05 | 15 | 54 | 11 | 2 | 5 | 77 |
-| last720d | 2025-01-10 | 27 | 151 | 11 | 3 | 5 | 351 |
+| 30d | 2026-12-02 | 1 | 2 | 2 | 0 | 2 | 0 |
+| last60d | 2026-11-02 | 1 | 2 | 2 | 0 | 4 | 3 |
+| 90d | 2026-10-03 | 5 | 12 | 3 | 0 | 4 | 14 |
+| last180d | 2026-07-05 | 7 | 20 | 9 | 1 | 6 | 26 |
+| 360d | 2026-01-06 | 15 | 54 | 11 | 2 | 6 | 77 |
+| last720d | 2025-01-11 | 27 | 151 | 11 | 3 | 6 | 351 |
 
 ## Release assets
 
@@ -76,4 +86,4 @@ Install metadata for aws-iam-authenticator lives in the [x-cmd/install](https://
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:44:18Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:05:21Z._
